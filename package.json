@@ -1,1 +1,12 @@
-{"name":"jianghu-online","version":"0.1.0","private":true,"description":"Multiplayer browser RPG prototype","main":"server.js","scripts":{"start":"node server.js"},"dependencies":{"ws":"^8.18.0"}}
+{
+  "name": "jianghu-online-cloudflare",
+  "version": "0.2.0",
+  "private": true,
+  "scripts": {
+    "deploy": "wrangler deploy",
+    "dev": "wrangler dev"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}
