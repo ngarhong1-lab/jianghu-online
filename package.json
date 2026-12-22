@@ -1,0 +1,1 @@
+{"name":"jianghu-online","version":"0.1.0","private":true,"description":"Multiplayer browser RPG prototype","main":"server.js","scripts":{"start":"node server.js"},"dependencies":{"ws":"^8.18.0"}}
